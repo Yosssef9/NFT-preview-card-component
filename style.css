@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(217, 54%, 11%);
+  height: 100vh;
+  color: hsl(0, 0%, 100%);
+}
+
+.card {
+  padding: 20px;
+  background-color: hsl(216, 50%, 16%);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 15px;
+  text-align: start;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+}
+
+.main-img {
+  width: 350px;
+  height: auto;
+  border-radius: 15px;
+}
+
+.dsecreption {
+  text-align: start;
+  font-size: 20px;
+}
+
+.dsecreption h3 {
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+.dsecreption p {
+  max-width: 360px;
+  font-weight: 300;
+  margin-bottom: 20px;
+  color: hsl(215deg 35.23% 57.07%);
+}
+
+.info {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.info-1 {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  color: hsl(178, 100%, 50%);
+}
+.info-2 {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+  color: hsl(215deg 35.23% 57.07%);
+}
+
+.info span {
+}
+
+.line {
+  margin: 20px 0;
+  background-color: hsl(215, 32%, 27%);
+  width: 100%;
+  height: 1px;
+}
+
+.creation {
+  display: flex;
+  align-items: center;
+  text-align: start;
+  column-gap: 10px;
+  width: 100%;
+  font-weight: 300px;
+}
+
+.creation img {
+  width: 35px;
+  border: 1px solid hsl(0, 0%, 100%);
+  border-radius: 50%;
+}
+
+.creation p span {
+  color: hsl(215deg 35.23% 57.07%);
+}
